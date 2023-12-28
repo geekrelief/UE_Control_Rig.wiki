@@ -1,4 +1,5 @@
-
+Research: http://www.cemyuksel.com/research/interpolating_curves/ A class of C2 interpolating splines as an alternative to B-Splines and Hermites
+---
 To setup the spine, the rig has as a function that calculates the inner control points of a B-Spline that goes through 4 points. The following explains how that's calculated by solving for $C_1, C_2$ where $D_0, D_1, D_2, D_3$ would be the positions of the bones. $C_0, C_3$ would match the positions of the $D_0, D_3$ bones, and $C_1, C_2$ map to the IK controls. In the Mannequin the number of bones is 4, if we change that then the calculation would need to change to calculate a different number of control points.
 
 If you have 4 control points and 4 data points, and you want to fit a cubic B-spline curve through these points, you can set up a system of linear equations to determine the control points. The cubic B-spline curve can be represented as:
